@@ -2,6 +2,11 @@
   "team_records": {
     "year_by_year": [
       {
+        "year": 2026,
+        "record": "10-0",
+        "note": "NCFA Champions"
+      },
+      {
         "year": 2025,
         "record": "9-0",
         "note": "NCFA Champions"
@@ -90,83 +95,93 @@
     "points_game": [
       {
         "rank": 1,
-        "text": "91, (2024, UW-Milwaukee)",
+        "text": "105, (2026, Wright State)",
         "marker": "*"
       },
       {
         "rank": 2,
+        "text": "91, (2024, UW-Milwaukee)",
+        "marker": null
+      },
+      {
+        "rank": 3,
         "text": "69, (2023, Oakland)",
         "marker": null
       },
       {
-        "rank": 3,
+        "rank": 4,
         "text": "66, (2023, Toledo)",
         "marker": null
       },
       {
-        "rank": 3,
+        "rank": 4,
         "text": "66, (2016, UM-Flint)",
         "marker": null
       },
       {
-        "rank": 5,
-        "text": "63, (2022, George Mason)",
+        "rank": 4,
+        "text": "66, (2026, Cincinnati United)",
         "marker": null
       }
     ],
     "points_season": [
       {
         "rank": 1,
-        "text": "387 (2022)",
+        "text": "518 (2026)",
         "marker": null
       },
       {
         "rank": 2,
-        "text": "380 (2025)",
+        "text": "387 (2022)",
         "marker": null
       },
       {
         "rank": 3,
-        "text": "375 (2023)",
+        "text": "380 (2025)",
         "marker": null
       },
       {
         "rank": 4,
-        "text": "327 (2021)",
+        "text": "375 (2023)",
         "marker": null
       },
       {
         "rank": 5,
-        "text": "318 (2024)",
+        "text": "327 (2021)",
         "marker": null
       },
       {
         "rank": 6,
-        "text": "295 (2019)",
+        "text": "318 (2024)",
         "marker": null
       },
       {
         "rank": 7,
-        "text": "213 (2016)",
+        "text": "295 (2019)",
         "marker": null
       },
       {
         "rank": 8,
-        "text": "179 (2013)",
+        "text": "213 (2016)",
         "marker": null
       },
       {
         "rank": 9,
-        "text": "166 (2017)",
+        "text": "179 (2013)",
         "marker": null
       },
       {
         "rank": 10,
-        "text": "129 (2018)",
+        "text": "166 (2017)",
         "marker": null
       },
       {
         "rank": 11,
+        "text": "129 (2018)",
+        "marker": null
+      },
+      {
+        "rank": 12,
         "text": "107 (2012)",
         "marker": null
       }
@@ -174,28 +189,27 @@
     "points_per_game_season": [
       {
         "rank": 1,
-        "text": "48.4, (2022)",
+        "text": "51.8 (2026)",
         "marker": null
       },
-      
       {
         "rank": 2,
-        "text": "42.2 (2025)",
+        "text": "48.4, (2022)",
         "marker": null
       },
       {
         "rank": 3,
-        "text": "41.6 (2023)",
+        "text": "42.2 (2025)",
         "marker": null
       },
       {
         "rank": 4,
-        "text": "36.9, (2019)",
+        "text": "41.6 (2023)",
         "marker": null
       },
       {
         "rank": 5,
-        "text": "36.3, (2021)",
+        "text": "36.9, (2019)",
         "marker": null
       }
     ],
@@ -568,7 +582,9 @@
           "score_a": 30,
           "team_b": "George Mason",
           "score_b": 0,
-          "markers": ["*"],
+          "markers": [
+            "*"
+          ],
           "note": "NCFA Classic (neutral site)",
           "raw": "OHIO STATE 30 @ George Mason 0*"
         },
@@ -1267,7 +1283,6 @@
           "note": "NCFA National Championship Game",
           "raw": "Clayton State 13 vs. OHIO STATE 20+"
         }
-        
       ]
     },
     {
@@ -1364,6 +1379,111 @@
           "raw": "Coppin State 8 vs. OHIO STATE 28"
         }
       ]
+    },
+    {
+      "season_header": "2026 (10-0, 3-0 Great Lakes)",
+      "games": [
+        {
+          "outcome": "W",
+          "site": "away",
+          "team_a": "OHIO STATE",
+          "score_a": 17,
+          "team_b": "Michigan State",
+          "score_b": 16,
+          "note": null,
+          "raw": "OHIO STATE 17 @ Michigan State 16"
+        },
+        {
+          "outcome": "W",
+          "site": "away",
+          "team_a": "OHIO STATE",
+          "score_a": 62,
+          "team_b": "Pittsburgh",
+          "score_b": 7,
+          "note": null,
+          "raw": "OHIO STATE 62 @ Pittsburgh 7"
+        },
+        {
+          "outcome": "W",
+          "site": "home",
+          "team_a": "George Mason",
+          "score_a": 6,
+          "team_b": "OHIO STATE",
+          "score_b": 52,
+          "note": null,
+          "raw": "George Mason 6 @ OHIO STATE 52"
+        },
+        {
+          "outcome": "W",
+          "site": "away",
+          "team_a": "OHIO STATE",
+          "score_a": 47,
+          "team_b": "Wilmington (JV)",
+          "score_b": 13,
+          "note": null,
+          "raw": "OHIO STATE 47 @ Wilmington (JV) 13"
+        },
+        {
+          "outcome": "W",
+          "site": "home",
+          "team_a": "Wright State",
+          "score_a": 0,
+          "team_b": "OHIO STATE",
+          "score_b": 105,
+          "note": null,
+          "raw": "Wright State 0 @ OHIO STATE 105"
+        },
+        {
+          "outcome": "W",
+          "site": "home",
+          "team_a": "Cincinnati United",
+          "score_a": 0,
+          "team_b": "OHIO STATE",
+          "score_b": 66,
+          "note": null,
+          "raw": "Cincinnati United 0 @ OHIO STATE 66"
+        },
+        {
+          "outcome": "W",
+          "site": "away",
+          "team_a": "OHIO STATE",
+          "score_a": 49,
+          "team_b": "Toledo",
+          "score_b": 20,
+          "note": null,
+          "raw": "OHIO STATE 49 @ Toledo 20"
+        },
+        {
+          "outcome": "W",
+          "site": "home",
+          "team_a": "Oakland",
+          "score_a": 8,
+          "team_b": "OHIO STATE",
+          "score_b": 65,
+          "note": "Great Lakes Conference Playoff",
+          "raw": "Oakland 8 @ OHIO STATE 65"
+        },
+        {
+          "outcome": "W",
+          "site": "home",
+          "team_a": "Toledo",
+          "score_a": 21,
+          "team_b": "OHIO STATE",
+          "score_b": 41,
+          "note": "Great Lakes Conference Championship",
+          "raw": "Toledo 21 @ OHIO STATE 41"
+        },
+        {
+          "outcome": "W",
+          "site": "neutral",
+          "team_a": "Coppin State",
+          "score_a": 6,
+          "team_b": "OHIO STATE",
+          "score_b": 14,
+          "note": "NCFA National Championship",
+          "raw": "Coppin State 6 vs. OHIO STATE 14"
+        }
+      ]
     }
   ],
   "record_vs_opponents": {
@@ -1384,10 +1504,10 @@
       },
       {
         "opponent": "Cincinnati United",
-        "won": 2,
+        "won": 3,
         "lost": 0,
         "first_meeting": 2024,
-        "last_meeting": 2025
+        "last_meeting": 2026
       },
       {
         "opponent": "Clayton State",
@@ -1405,10 +1525,10 @@
       },
       {
         "opponent": "Coppin State",
-        "won": 3,
+        "won": 4,
         "lost": 2,
         "first_meeting": 2012,
-        "last_meeting": 2025
+        "last_meeting": 2026
       },
       {
         "opponent": "Denison (JV)",
@@ -1426,10 +1546,10 @@
       },
       {
         "opponent": "George Mason",
-        "won": 9,
+        "won": 10,
         "lost": 0,
         "first_meeting": 2013,
-        "last_meeting": 2025
+        "last_meeting": 2026
       },
       {
         "opponent": "Gordon State",
@@ -1468,10 +1588,10 @@
       },
       {
         "opponent": "Michigan State",
-        "won": 7,
+        "won": 8,
         "lost": 1,
         "first_meeting": 2015,
-        "last_meeting": 2025
+        "last_meeting": 2026
       },
       {
         "opponent": "Mount Union (JV)",
@@ -1489,10 +1609,10 @@
       },
       {
         "opponent": "Oakland",
-        "won": 5,
+        "won": 6,
         "lost": 4,
         "first_meeting": 2013,
-        "last_meeting": 2023
+        "last_meeting": 2026
       },
       {
         "opponent": "Ohio Northern (JV)",
@@ -1517,10 +1637,10 @@
       },
       {
         "opponent": "Pittsburgh",
-        "won": 5,
+        "won": 6,
         "lost": 0,
         "first_meeting": 2017,
-        "last_meeting": 2023
+        "last_meeting": 2026
       },
       {
         "opponent": "RMU-Peoria",
@@ -1545,10 +1665,10 @@
       },
       {
         "opponent": "Toledo",
-        "won": 5,
+        "won": 7,
         "lost": 0,
         "first_meeting": 2021,
-        "last_meeting": 2025
+        "last_meeting": 2026
       },
       {
         "opponent": "UW-Milwaukee",
@@ -1566,10 +1686,10 @@
       },
       {
         "opponent": "Wright State",
-        "won": 14,
+        "won": 15,
         "lost": 1,
         "first_meeting": 2012,
-        "last_meeting": 2025
+        "last_meeting": 2026
       },
       {
         "opponent": "Xavier",
@@ -1577,14 +1697,45 @@
         "lost": 0,
         "first_meeting": 2012,
         "last_meeting": 2013
+      },
+      {
+        "opponent": "Wilmington (JV)",
+        "won": 1,
+        "lost": 0,
+        "first_meeting": 2026,
+        "last_meeting": 2026
       }
     ],
     "overall": {
-      "won": 81,
+      "won": 95,
       "lost": 27
     }
   },
   "awards": [
+    {
+      "title": "2026 NCFA Offensive Player of the Year",
+      "role": "Quarterback",
+      "person": "Corbyn Aleshire",
+      "narrative": ""
+    },
+    {
+      "title": "2026 NCFA Defensive Player of the Year",
+      "role": "Defensive Tackle",
+      "person": "Matt Humphreys",
+      "narrative": ""
+    },
+    {
+      "title": "2026 NCFA National Championship Game MVP",
+      "role": "Defensive Back",
+      "person": "Anthony Tulli",
+      "narrative": ""
+    },
+    {
+      "title": "2026 NCFA Assistant Coach of the Year",
+      "role": "Assistant Coach",
+      "person": "Brendan McNeill",
+      "narrative": ""
+    },
     {
       "title": "2025 NCFA Defensive Player of the Year",
       "role": "Defensive End",
@@ -1933,6 +2084,68 @@
           "name": "Chris Kuzak",
           "position": "DL"
         }
+      ],
+      "2026": [
+        {
+          "name": "Corbyn Aleshire",
+          "position": "QB"
+        },
+        {
+          "name": "Milan Jackson",
+          "position": "RB"
+        },
+        {
+          "name": "Ricardo Washington",
+          "position": "WR"
+        },
+        {
+          "name": "Wes Chizmar",
+          "position": "OT"
+        },
+        {
+          "name": "Liam Logan",
+          "position": "OG"
+        },
+        {
+          "name": "Conor Clevenger",
+          "position": "C"
+        },
+        {
+          "name": "Elijah Lowden",
+          "position": "DE"
+        },
+        {
+          "name": "Matt Humphreys",
+          "position": "DT"
+        },
+        {
+          "name": "Dane Barcalow",
+          "position": "LB"
+        },
+        {
+          "name": "Evan Riggs",
+          "position": "LB"
+        },
+        {
+          "name": "Stosh Niezgoda",
+          "position": "CB"
+        },
+        {
+          "name": "Reagan Little",
+          "position": "S"
+        },
+        {
+          "name": "Vann Riordan",
+          "position": "S"
+        },
+        {
+          "name": "Rajan Venkatesh",
+          "position": "K"
+        },
+        {
+          "name": "Damian Hanf",
+          "position": "P"
+        }
       ]
     },
     "second_team": {
@@ -2184,6 +2397,24 @@
         {
           "name": "George Shapiro",
           "position": "Safety"
+        }
+      ],
+      "2026": [
+        {
+          "name": "Tommy Delaney",
+          "position": "TE"
+        },
+        {
+          "name": "DeSean Bonte",
+          "position": "WR"
+        },
+        {
+          "name": "Jake Thompson",
+          "position": "WR"
+        },
+        {
+          "name": "Joey Madsen",
+          "position": "OT"
         }
       ]
     },
@@ -2633,45 +2864,55 @@
       "Rushing Yards (Career)": [
         {
           "rank": 1,
-          "text": "Kellyn Gerenstein, 2,145 (2018-22)"
+          "text": "Kellyn Gerenstein, 2,145 (2018-22)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Jalen Haley, 1,488 (2021-24)"
+          "text": "Jalen Haley, 1,488 (2021-24)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Johnathan Thiele, 1,163 (2021-present)"
+          "text": "Johnathan Thiele, 1,163 (2021-present)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Madu Eneli, 1,071 (2017, 2019)"
+          "text": "Madu Eneli, 1,071 (2017, 2019)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "JR Burton, 618 (2023-present)"
+          "text": "Milan Jackson, 983 (2025-26)",
+          "marker": null
         }
       ],
       "Rushing Yards (Season)": [
         {
           "rank": 1,
-          "text": "Kellyn Gerenstein, 915 (2022)"
+          "text": "Kellyn Gerenstein, 915 (2022)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Jalen Haley, 841 (2021)"
+          "text": "Jalen Haley, 841 (2021)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Madu Eneli, 670 (2017)"
+          "text": "Milan Jackson, 683 (2026)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Kellyn Gerenstein, 651 (2021)"
+          "text": "Madu Eneli, 670 (2017)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Jalen Haley, 635 (2022)"
+          "text": "Kellyn Gerenstein, 651 (2021)",
+          "marker": null
         }
       ],
       "Rushing Yards (Game)": [
@@ -2721,23 +2962,28 @@
       "Rushing Touchdowns (Season)": [
         {
           "rank": 1,
-          "text": "Niko Pappas, 15 (2025)"
+          "text": "Niko Pappas, 15 (2025)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Kellyn Gerenstein, 14 (2021)"
+          "text": "Kellyn Gerenstein, 14 (2021)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Kellyn Gerenstein, 13 (2022)"
+          "text": "Kellyn Gerenstein, 13 (2022)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Jalen Haley, 11 (2021)"
+          "text": "Ethan Young, 12 (2026)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Kellyn Gerenstein, 10 (2019)"
+          "text": "Jalen Haley, 11 (2021)",
+          "marker": null
         }
       ],
       "Rushing Touchdowns (Game)": [
@@ -2769,23 +3015,28 @@
       "Rush Attempts (Season)": [
         {
           "rank": 1,
-          "text": "Jalen Haley, 113 (2021)"
+          "text": "Jalen Haley, 113 (2021)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Jalen Haley, 103 (2022)"
+          "text": "Jalen Haley, 103 (2022)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Kellyn Gerenstein, 98 (2021)"
+          "text": "Kellyn Gerenstein, 98 (2021)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Madu Eneli, 88 (2017)"
+          "text": "Milan Jackson, 95 (2026)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Jack Laing, 85 (2023)"
+          "text": "Madu Eneli, 88 (2017)",
+          "marker": null
         }
       ],
       "Rush Attempts (Game)": [
@@ -2815,45 +3066,55 @@
       "Receiving Yards (Career)": [
         {
           "rank": 1,
-          "text": "Casey Scroggins, 1,921 (2019-22)"
+          "text": "Casey Scroggins, 1,921 (2019-22)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Abdou Keita, 1,414 (2022-23)"
+          "text": "Abdou Keita, 1,414 (2022-23)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Geoff Green II, 713 (2019)"
+          "text": "Ricardo Washington, 1,366 (2025-26)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "David Cooper, 601 (2021-23)"
+          "text": "DeSean Bonte, 768 (2025-26)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Zach Hayes, 550 (2023)"
+          "text": "Geoff Green II, 713 (2019)",
+          "marker": null
         }
       ],
       "Receiving Yards (Season)": [
         {
           "rank": 1,
-          "text": "Casey Scroggins, 931 (2021)"
+          "text": "Casey Scroggins, 931 (2021)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Abdou Keita, 748 (2023)"
+          "text": "Ricardo Washington, 769 (2026)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Casey Scroggins, 720 (2022)"
+          "text": "Abdou Keita, 748 (2023)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Geoff Green II, 713 (2019)"
+          "text": "Casey Scroggins, 720 (2022)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Abdou Keita, 666 (2022)"
+          "text": "Geoff Green II, 713 (2019)",
+          "marker": null
         }
       ],
       "Receiving Yards (Game)": [
@@ -2925,45 +3186,55 @@
       "Yards Per Reception Career (min. 2 seasons played)": [
         {
           "rank": 1,
-          "text": "Abdou Keita, 22.8 (2022-23)"
+          "text": "Abdou Keita, 22.8 (2022-23)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "David Cooper, 19.4 (2021-23)"
+          "text": "David Cooper, 19.4 (2021-23)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Ricardo Washington, 17.1 (2025)"
+          "text": "DeSean Bonte, 17.1 (2025-26)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Casey Scroggins, 16.1 (2019-22)"
+          "text": "Ricardo Washington, 16.7 (2025-26)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "DeShawn White, 14.1 (2017, 2019)"
+          "text": "Casey Scroggins, 16.1 (2019-22)",
+          "marker": null
         }
       ],
       "Receiving Touchdowns (Season)": [
         {
           "rank": 1,
-          "text": "Casey Scroggins, 14 (2022)"
+          "text": "Casey Scroggins, 14 (2022)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Abdou Keita, 13 (2023)"
+          "text": "Abdou Keita, 13 (2023)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Ricardo Washington, 11 (2025)"
+          "text": "Ricardo Washington, 11 (2025)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Abdou Keita, 9 (2022)"
+          "text": "Abdou Keita, 9 (2022)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "3 tied with 8"
+          "text": "4 tied with 8",
+          "marker": null
         }
       ],
       "Receiving Touchdowns (Game)": [
@@ -2979,23 +3250,28 @@
       "Receptions (Season)": [
         {
           "rank": 1,
-          "text": "Casey Scroggins, 55 (2022)"
+          "text": "Casey Scroggins, 55 (2022)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Casey Scroggins, 45 (2021)"
+          "text": "Ricardo Washington, 47 (2026)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Zach Hayes, 43 (2023)"
+          "text": "Casey Scroggins, 45 (2021)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Geoff Green II, 36 (2019)"
+          "text": "Zach Hayes, 43 (2023)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Ricardo Washington, 35 (2025)"
+          "text": "Geoff Green II, 36 (2019)",
+          "marker": null
         }
       ],
       "Receptions (Game)": [
@@ -3019,23 +3295,28 @@
       "Receptions (Career)": [
         {
           "rank": 1,
-          "text": "Casey Scroggins, 119 (2019-22)"
+          "text": "Casey Scroggins, 119 (2019-22)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Abdou Keita, 62 (2022-23)"
+          "text": "Ricardo Washington, 82 (2025-26)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Jalen Haley, 47 (2021-24)"
+          "text": "Abdou Keita, 62 (2022-23)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Zach Hayes, 43 (2023)"
+          "text": "Jalen Haley, 47 (2021-24)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Geoff Green II, 36 (2019)"
+          "text": "DeSean Bonte, 45 (2025-26)",
+          "marker": null
         }
       ]
     },
@@ -3065,23 +3346,33 @@
       "Tackles (Season)": [
         {
           "rank": 1,
-          "text": "Kody Brown, 93 (2017)"
+          "text": "Kody Brown, 93 (2017)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Colby Stahl, 69 (2021)"
+          "text": "Evan Riggs, 86 (2026)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Tyler Beckman, 66 (2023)"
+          "text": "Colby Stahl, 69 (2021)",
+          "marker": null
         },
         {
-          "rank": 4,
-          "text": "Ryan Keenan, 63 (2024)"
+          "rank": 3,
+          "text": "Vann Riordan, 69 (2026)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Christian Allen, 60 (2023)"
+          "text": "Tyler Beckman, 66 (2023)",
+          "marker": null
+        },
+        {
+          "rank": 5,
+          "text": "Dane Barcalow, 66 (2026)",
+          "marker": null
         }
       ],
       "Tackles (Game)": [
@@ -3167,45 +3458,55 @@
       "Sacks (Career)": [
         {
           "rank": 1,
-          "text": "Trey Jones, 24.5 (2022-present)"
+          "text": "Matt Humphreys, 29 (2023-26)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Michael Fenstermaker, Jr., 22.5"
+          "text": "Trey Jones, 24.5 (2022-present)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Chase Gasser, 19 (2017-19)"
+          "text": "Michael Fenstermaker, Jr., 22.5",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Matt Humphreys, 15.5 (2023-25)"
+          "text": "Elijah Lowden, 19.5 (2024-26)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Dierre Blash, 14.5 (2018-21)"
+          "text": "Chase Gasser, 19 (2017-19)",
+          "marker": null
         }
       ],
       "Sacks (Season)": [
         {
           "rank": 1,
-          "text": "Michael Fenstermaker Jr., 12 (2017)"
+          "text": "Matt Humphreys, 13.5 (2026)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Matt Humphreys, 10 (2024)"
+          "text": "Michael Fenstermaker Jr., 12 (2017)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Dierre Blash, 9.5 (2021)"
+          "text": "Elijah Lowden, 11 (2026)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "Chase Gasser, 9 (2017)"
+          "text": "Matt Humphreys, 10 (2024)",
+          "marker": null
         },
         {
-          "rank": 4,
-          "text": "Trey Jones, 9 (2024)"
+          "rank": 5,
+          "text": "Dierre Blash, 9.5 (2021)",
+          "marker": null
         }
       ],
       "Sacks (Game)": [
@@ -3233,29 +3534,65 @@
       "Interceptions (Career)": [
         {
           "rank": 1,
-          "text": "Casey Scroggins, 12 (2019-22)"
+          "text": "Casey Scroggins, 12 (2019-22)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Tavontae Norwood, 6 (2017-18)"
-        },
-        {
-          "rank": 2,
-          "text": "Drey Bowden, 6 (2017-18)"
+          "text": "Reagan Little, 8 (2023-26)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "6 tied with 4"
+          "text": "Tavontae Norwood, 6 (2017-18)",
+          "marker": null
+        },
+        {
+          "rank": 3,
+          "text": "Drey Bowden, 6 (2017-18)",
+          "marker": null
+        },
+        {
+          "rank": 5,
+          "text": "Anthony Tulli, 5 (2026)",
+          "marker": null
+        },
+        {
+          "rank": 5,
+          "text": "Vann Riordan, 5 (2026)",
+          "marker": null
+        },
+        {
+          "rank": 7,
+          "text": "7 tied with 4",
+          "marker": null
         }
       ],
       "Interceptions (Season)": [
         {
           "rank": 1,
-          "text": "Casey Scroggins, 6 (2021, 2022)"
+          "text": "Casey Scroggins, 6 (2021, 2022)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "6 tied with 4"
+          "text": "Reagan Little, 5 (2026)",
+          "marker": null
+        },
+        {
+          "rank": 2,
+          "text": "Vann Riordan, 5 (2026)",
+          "marker": null
+        },
+        {
+          "rank": 2,
+          "text": "Anthony Tulli, 5 (2026)",
+          "marker": null
+        },
+        {
+          "rank": 5,
+          "text": "7 tied with 4",
+          "marker": null
         }
       ],
       "Interceptions (Game)": [
@@ -3295,9 +3632,13 @@
         },
         {
           "rank": 4,
+          "text": "Reagan Little, 13 (2023-26)",
+          "marker": null
+        },
+        {
+          "rank": 4,
           "text": "Tommy Roberts III, 13 (2025)"
         }
-
       ],
       "Pass Deflections (Game)": [
         {
@@ -3320,23 +3661,33 @@
       "Forced Fumbles (Career)": [
         {
           "rank": 1,
-          "text": "Kody Brown, 6 (2016-17)"
+          "text": "Kody Brown, 6 (2016-17)",
+          "marker": null
         },
         {
           "rank": 1,
-          "text": "Dylan Barron, 6 (2014-18)"
+          "text": "Dylan Barron, 6 (2014-18)",
+          "marker": null
         },
         {
           "rank": 1,
-          "text": "Dierre Blash, 6 (2018-21)"
+          "text": "Dierre Blash, 6 (2018-21)",
+          "marker": null
         },
         {
-          "rank": 4,
-          "text": "Chase Gasser, 4 (2017-19)"
+          "rank": 1,
+          "text": "Matt Humphreys, 6 (2023-26)",
+          "marker": null
         },
         {
-          "rank": 4,
-          "text": "Jackson Rittman, 4 (2021-24)"
+          "rank": 5,
+          "text": "Chase Gasser, 4 (2017-19)",
+          "marker": null
+        },
+        {
+          "rank": 5,
+          "text": "Jackson Rittman, 4 (2021-24)",
+          "marker": null
         }
       ],
       "Forced Fumbles (Season)": [
@@ -3350,7 +3701,7 @@
         },
         {
           "rank": 3,
-          "text": "5 tied with 3"
+          "text": "6 tied with 3"
         }
       ],
       "Forced Fumbles (Game)": [
@@ -3402,109 +3753,137 @@
       "Field Goals Made (Season)": [
         {
           "rank": 1,
-          "text": "Alex Strohm, 7 (2019)"
+          "text": "Alex Strohm, 7 (2019)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Lorenzo King, 5 (2017)"
+          "text": "Lorenzo King, 5 (2017)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "David Rive, 4 (2021)"
+          "text": "David Rive, 4 (2021)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "David Rive, 4 (2022)"
+          "text": "David Rive, 4 (2022)",
+          "marker": null
         },
         {
-          "rank": 5,
-          "text": "David Rive, 3 (2023, 2024)"
+          "rank": 3,
+          "text": "Rajan Venkatesh, 4 (2026)",
+          "marker": null
         }
       ],
       "Longest Field Goal Made (Game)": [
         {
           "rank": 1,
-          "text": "Lorenzo King, 41 yards (2017, George Mason)"
+          "text": "Rajan Venkatesh, 43 yards (2026)",
+          "marker": null
         },
         {
-          "rank": 1,
-          "text": "David Rive, 41 yards (2022, Wright State)"
+          "rank": 2,
+          "text": "Lorenzo King, 41 yards (2017, George Mason)",
+          "marker": null
         },
         {
-          "rank": 3,
-          "text": "Brian Purvis, 40 yards (2013, Loyola)"
+          "rank": 2,
+          "text": "David Rive, 41 yards (2022, Wright State)",
+          "marker": null
         },
         {
-          "rank": 3,
-          "text": "David Rive, 40 (2024, Ohio Wesleyan JV)"
+          "rank": 4,
+          "text": "Brian Purvis, 40 yards (2013, Loyola)",
+          "marker": null
         },
         {
-          "rank": 5,
-          "text": ". Lorenzo King, 36 yards (2018, Apprentice School)"
+          "rank": 4,
+          "text": "David Rive, 40 (2024, Ohio Wesleyan JV)",
+          "marker": null
         }
       ],
       "Extra Points Made (Season)": [
         {
           "rank": 1,
-          "text": "David Rive, 46 (2023)"
+          "text": "Rajan Venkatesh, 63 (2026)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Jacob Cramer, 45 (2025)"
-        },
-        {
-          "rank": 2,
-          "text": "David Rive, 41 (2024)"
+          "text": "David Rive, 46 (2023)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "David Rive, 40 (2022)"
+          "text": "Jacob Cramer, 45 (2025)",
+          "marker": null
         },
         {
           "rank": 4,
-          "text": "David Rive, 31 (2021)"
+          "text": "David Rive, 41 (2024)",
+          "marker": null
         },
         {
           "rank": 5,
-          "text": "Alex Strohm, 27 (2019)"
+          "text": "David Rive, 40 (2022)",
+          "marker": null
         }
       ],
       "Yards Per Punt (Season)": [
         {
           "rank": 1,
-          "text": "Lorenzo King, 40,41 (2017)"
+          "text": "Lorenzo King, 40.41 (2017)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Lorenzo King, 37.13 (2018)"
+          "text": "Damian Hanf, 38.78 (2026)",
+          "marker": null
         },
         {
           "rank": 3,
-          "text": "Lorenzo King, 35.50 (2019)"
+          "text": "Lorenzo King, 37.13 (2018)",
+          "marker": null
+        },
+        {
+          "rank": 4,
+          "text": "Lorenzo King, 35.50 (2019)",
+          "marker": null
         }
       ],
       "Longest Punt (Game)": [
         {
           "rank": 1,
-          "text": "Lorenzo King, 55 (2017, Miami)"
+          "text": "Damian Hanf, 58 (2026)",
+          "marker": null
         },
         {
           "rank": 2,
-          "text": "Lorenzo King, 54 (2017, Wright State)"
+          "text": "Lorenzo King, 55 (2017, Miami)",
+          "marker": null
         },
         {
-          "rank": 2,
-          "text": "Lorenzo King, 54 (2018, Apprentice School)"
+          "rank": 3,
+          "text": "Lorenzo King, 54 (2017, Wright State)",
+          "marker": null
         },
         {
-          "rank": 4,
-          "text": "Lorenzo King, 52 (2019, Pitt)"
+          "rank": 3,
+          "text": "Lorenzo King, 54 (2018, Apprentice School)",
+          "marker": null
+        },
+        {
+          "rank": 5,
+          "text": "Lorenzo King, 52 (2019, Pitt)",
+          "marker": null
         }
       ]
     }
   },
   "_meta": {
     "source_file": "c:\\Users\\reaga\\OneDrive\\Documents\\GitHub\\CFB record book\\ohio-state-club-football-record-book-2.txt",
-    "notes": "Best-effort parse. Some markers (*,^,+,$) and legends preserved at game level; legends text not duplicated per season."
+    "notes": "Best-effort parse. Some markers (*,^,+,$) and legends preserved at game level; legends text not duplicated per season. 2026 update: results from ncfafootball.org schedules and post-season pages; All-Americans and awards from the NCFA 2026 PDFs; stat records from ncfafootball.org league stats (tackles = solo + assisted)."
   }
 }
