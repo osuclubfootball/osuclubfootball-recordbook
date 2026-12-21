@@ -16,11 +16,11 @@
       <nav class="top-nav" aria-label="Sections">
         <a href="index.html">Home</a>
         <a href="team-records.html">Team Records</a>
-        <a href="game-by-game.html">Game-by-Game</a>
-        <a href="record-vs-opponents.html">Record vs. Opponents</a>
+        <a href="game-by-game.html">Games</a>
+        <a href="record-vs-opponents.html">Opponents</a>
         <a href="awards.html">Awards</a>
-        <a href="all-americans.html">All-Americans and Captains</a>
-        <a href="stats.html">Stat Leaders</a>
+        <a href="all-americans.html">All-Americans</a>
+        <a href="stats.html">Stats</a>
         <a href="find-a-player.html">Find a Player</a>
       </nav>
     </div>
@@ -49,26 +49,28 @@
     </div>
   </footer>
 
+  <script src="script.js"></script>
   <script>
+    // Hero entrance: quick stagger on first view, instant on repeat visits.
     function animateStats() {
-      const statsGrid = document.querySelector('.stats-grid');
+      const grid = document.querySelector('.stats-grid');
       const stats = document.querySelectorAll('.stat');
-      const rect = statsGrid.getBoundingClientRect();
-      const isInView = rect.top < window.innerHeight && rect.bottom > 0;
-      if (isInView) {
-        statsGrid.classList.add('visible');
-        stats.forEach((stat, index) => {
-          setTimeout(() => {
-            stat.classList.add('animate');
-          }, index * 200);
-        });
-      }
+      if (grid.classList.contains('visible')) return;
+      const rect = grid.getBoundingClientRect();
+      if (!(rect.top < window.innerHeight && rect.bottom > 0)) return;
+      grid.classList.add('visible');
+      const calm = document.documentElement.classList.contains('calm');
+      stats.forEach((stat, i) => {
+        if (calm) { stat.classList.add('animate'); return; }
+        setTimeout(() => stat.classList.add('animate'), i * 70);
+      });
+      // Pulse the headline number once it lands (first visit only)
+      if (!calm) setTimeout(() => window.pulse && window.pulse(document.querySelector('.stat.big')), stats.length * 70 + 380);
+      window.removeEventListener('scroll', animateStats);
     }
-    window.addEventListener('scroll', animateStats);
-    window.addEventListener('load', animateStats);
-    if (document.readyState === 'complete') {
-      animateStats();
-    }
+    window.addEventListener('scroll', animateStats, { passive: true });
+    document.addEventListener('DOMContentLoaded', animateStats);
+    if (document.readyState !== 'loading') animateStats();
   </script>
 </body>
 </html>

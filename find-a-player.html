@@ -17,11 +17,11 @@
       <nav class="top-nav" aria-label="Sections">
         <a href="index.html">Home</a>
         <a href="team-records.html">Team Records</a>
-        <a href="game-by-game.html">Game-by-Game</a>
-        <a href="record-vs-opponents.html">Record vs. Opponents</a>
+        <a href="game-by-game.html">Games</a>
+        <a href="record-vs-opponents.html">Opponents</a>
         <a href="awards.html">Awards</a>
-        <a href="all-americans.html">All-Americans and Captains</a>
-        <a href="stats.html">Stat Leaders</a>
+        <a href="all-americans.html">All-Americans</a>
+        <a href="stats.html">Stats</a>
         <a href="find-a-player.html" class="active">Find a Player</a>
       </nav>
     </div>
@@ -132,9 +132,10 @@
 
     const total = sections.reduce((n, s) => n + results[s.key].length, 0);
     countEl.textContent = total === 0 ? "No results found." : `${total} result${total !== 1 ? "s" : ""} found.`;
+    if (total > 0 && window.pulse) window.pulse(countEl);
 
     if (total === 0) {
-      container.innerHTML = `<p class="results-empty">No matches for "<strong>${q}</strong>".<br>Try a last name, position, or category.</p>`;
+      container.innerHTML = `<p class="results-empty">No matches for "<strong>${q.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]))}</strong>".<br>Try a last name, position, or category.</p>`;
       return;
     }
 
